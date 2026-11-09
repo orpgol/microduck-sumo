@@ -1,0 +1,14 @@
+# Python and test caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.pytest_tmp/
+# Warp kernel cache (CPU runs write it inside the tree on the server)
+.warp_cache/
+# Training output stays on the server: runs, checkpoints, replays, smoke logs
+logs/
+*.pt
+*.onnx
+*.mjb.gz
+# OS
+.DS_Store

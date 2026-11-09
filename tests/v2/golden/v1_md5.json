@@ -1,0 +1,42 @@
+{
+ "_meta": {
+  "root": "/home/orpgol/Developer/microduck_sumo",
+  "globs": [
+   "duck_sumo/*.py",
+   "scripts/*.py",
+   "tests/*.py"
+  ],
+  "extra": [
+   "INTERFACES.md"
+  ]
+ },
+ "files": {
+  "INTERFACES.md": "1cea0022669de8b10b7f46e67cfc8196",
+  "duck_sumo/__init__.py": "5780c5bb982ea9a11d2a068a1e8be8cd",
+  "duck_sumo/aware.py": "67ad630a9c1d3928736abe7d7f3b624a",
+  "duck_sumo/brain.py": "3261881412dcdb1802ed3fec7f01fd99",
+  "duck_sumo/constants.py": "13def4061a7da9eb8167c465312ca92e",
+  "duck_sumo/env.py": "65bdd6df097effb70e46ce7e5501e878",
+  "duck_sumo/opponent.py": "cd5d4f987787e94a3fd6f44f80ce42bc",
+  "duck_sumo/perception.py": "a5373c66128c31bac5036eecb94e6873",
+  "duck_sumo/pilot.py": "19fd6dadf2067e45a32eddc76a8251e1",
+  "duck_sumo/referee.py": "e98a41ed47b96e7fca8bfdd2ef6faade",
+  "duck_sumo/runner.py": "b7e2af04cdbfb8bbf540af330223237f",
+  "duck_sumo/state.py": "f6349077acf20a8a77129fbecbcf3073",
+  "duck_sumo/tasks.py": "ed5dbf58a400b477705433c3906dcb70",
+  "duck_sumo/widen.py": "cf00ef98f9d5d03c1c2de044920f9495",
+  "scripts/play_sumo.py": "31f77787b224fb72bae841ad6f247427",
+  "scripts/play_sumo_aware.py": "9f0a3c7dd03d44a3e46c3e1e08426fba",
+  "scripts/play_sumo_brain.py": "4ff96e235a4289c5704560e567c80e9a",
+  "scripts/smoke.py": "b77541f92c0ba11d6ea075608422d2b4",
+  "scripts/smoke_aware.py": "323616776ab17766e1306c75700f0742",
+  "scripts/smoke_brain.py": "7fafa0f83cba84f4eab207b505bf8e74",
+  "scripts/train_sumo.py": "f010bc2e8b92f9c41dfda1793b9b89c5",
+  "scripts/train_sumo_aware.py": "d3fe8e9f8d5cd0bfed8431700fca4127",
+  "scripts/train_sumo_brain.py": "b726756545f06aa8a6b008c71ca9f7a7",
+  "tests/test_aware.py": "073761ff6cb07830f6790023b9115576",
+  "tests/test_brain.py": "1a113d433095c0f46471bc51f022540c",
+  "tests/test_pilot.py": "d75267977b9c85b47caae27e8f4aaacb",
+  "tests/test_pool.py": "a0874c1a439d1f8fcb30f1dc6916a1b1"
+ }
+}
